@@ -1,0 +1,35 @@
+.h11{
+    color: black;
+    background-color: aqua;
+    text-align: center;
+    border-radius: 20px;
+}
+.span1{
+    color: yellow;
+    background-color: black;
+    border-radius:  10px; 
+    border: 3px solid red;
+}
+.div1{
+    width: 1500px;
+    height: 600px;
+    background-color: black;
+    border-top-right-radius: 40px;
+    border-bottom-left-radius: 40px;
+    text-align: center;
+}
+.span2{
+    color: red; 
+    background-color: white;
+}
+.div2{
+    color: black ;
+    background-color: rgb(242, 242, 242);
+    border-radius: 60px;
+}
+
+
+
+
+  
+
